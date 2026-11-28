@@ -1,0 +1,9 @@
+run_date,pipeline,source_type,start_hour,input_gb
+2026-11-24,orders_to_lake,database,1.03,1.329
+2026-11-24,customers_cdc,database,0.54,0.035
+2026-11-24,payments_api,api,1.26,0.294
+2026-11-24,web_events,files,3.16,4.726
+2026-11-24,inventory_erp,database,2.54,1.354
+2026-11-24,ads_spend,api,0.81,0.295
+2026-11-24,returns_sftp,files,1.69,0.003
+2026-11-24,store_scans,files,3.63,1.666
