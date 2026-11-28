@@ -1,4 +1,4 @@
-![BigQuery ML Data Engineering Labs](images/BigQuery ML Data Engineering Labs.png)
+![BigQuery ML Data Engineering Labs](images/bigquery_ml.png)
 
 # BigQuery ML for Data Engineers: labs
 
